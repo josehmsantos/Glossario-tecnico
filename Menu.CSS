@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(120deg, #0a0a0a, #1a1a1a);
+    color: #fff;
+}
+
+.top-banner {
+    text-align: center;
+    padding: 20px;
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.menu-itens ul {
+    display: flex;          
+    flex-wrap: wrap;    
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+    list-style: none;
+}
+
+.menu-itens li {
+    background: linear-gradient(145deg, #1f1f1f, #2c2c2c);
+    border-radius: 15px;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: 2px solid #626464;
+}
+
+.menu-itens li:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #636464, 0 0 40px #32acac55;
+}
+
+.menu-itens img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 15px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.menu-itens a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+
+.assinatura {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #aaa;
+    padding: 30px 0;
+    border-top: 1px solid #333;
+}
